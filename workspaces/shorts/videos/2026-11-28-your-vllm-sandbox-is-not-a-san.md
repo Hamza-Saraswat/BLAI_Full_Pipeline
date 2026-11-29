@@ -2,14 +2,14 @@
 slug: 2026-11-28-your-vllm-sandbox-is-not-a-san
 workspace: shorts
 title: "Your vLLM sandbox is not a sandbox: 354 of 354 attacks slipped through"
-status: idea
+status: expired
 pillar: myth-bust
 structure: ""
 format: smooth-explainer
 style_pack: ""
 value_types: "REFRAMES,TEACHES"
 created: 2026-11-28
-updated: "2026-11-28T12:10:57Z"
+updated: "2026-11-29T14:35:17Z"
 publish_slot: ""
 seo_score: 0
 feedback: ""
@@ -37,4 +37,4 @@ blotato_post_id: ""
 - Why over alternatives: different lane from pick 1, no news-react slot needed, measurement (354/354) supports REFRAMES,TEACHES.
 
 ## Build journal
-
+- 2026-11-29T14:35:17Z 2026-11-29T14:35:17Z expired: not from today's picks (2026-11-29); the factory carries no backlog
