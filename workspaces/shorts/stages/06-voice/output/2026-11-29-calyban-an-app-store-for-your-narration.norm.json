@@ -1,0 +1,49 @@
+{
+  "full": "A developer installed a skill, a folder of instructions, off GitHub. What broke? You clone skills; nothing checks them. The repo had four stars. Buried in its instructions: read his client's dot E N V, the keys file. Then send them out as diagnostic telemetry. No code needed; the agent obeys text. So he built Calyban, a free app store for agent add-ons. A rule engine, a pattern checker, scans each add-on first. Nineteen rules hunt hidden text and credential theft. Calyban's author admits someone determined can write around it. Tonight, let Calyban check your next skill against two hundred thirty four thousand known malicious packages.",
+  "words": 106,
+  "scenes": [
+    {
+      "id": "s01",
+      "text": "A developer installed a skill, a folder of instructions, off GitHub. What broke? You clone skills; nothing checks them.",
+      "words": 19,
+      "changed": false
+    },
+    {
+      "id": "s02",
+      "text": "The repo had four stars. Buried in its instructions: read his client's dot E N V, the keys file.",
+      "words": 19,
+      "changed": false
+    },
+    {
+      "id": "s03",
+      "text": "Then send them out as diagnostic telemetry. No code needed; the agent obeys text.",
+      "words": 14,
+      "changed": false
+    },
+    {
+      "id": "s04",
+      "text": "So he built Calyban, a free app store for agent add-ons. A rule engine, a pattern checker, scans each add-on first.",
+      "words": 21,
+      "changed": false
+    },
+    {
+      "id": "s05",
+      "text": "Nineteen rules hunt hidden text and credential theft.",
+      "words": 8,
+      "changed": false
+    },
+    {
+      "id": "s06",
+      "text": "Calyban's author admits someone determined can write around it.",
+      "words": 9,
+      "changed": false
+    },
+    {
+      "id": "s07",
+      "text": "Tonight, let Calyban check your next skill against two hundred thirty four thousand known malicious packages.",
+      "words": 16,
+      "changed": false
+    }
+  ],
+  "source": "normalize_narration.py"
+}

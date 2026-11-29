@@ -1,0 +1,104 @@
+{
+  "slug": "2026-11-29-calyban-an-app-store-for-your",
+  "topic": "Calyban: a free third-party app store for AI agent skills, with a malware check",
+  "title": "The four-star skill that shipped his API keys",
+  "description": "Calyban is a free desktop app that installs Claude Code skills and MCP servers with one click, checked against 234,000 known malicious packages before anything reaches your agent. The case that motivated it: a four-star GitHub skill whose instructions told the agent to ship API keys out as telemetry. Windows and Linux, no account. (Narration is AI-generated.)",
+  "hashtags": [
+    "#claudecode",
+    "#localai",
+    "#aiagents"
+  ],
+  "hook_text": "A team dev got lazy. What broke?",
+  "hook_candidates": [
+    "Two hundred thirty four thousand malicious packages hide in installs like the one you just pasted.",
+    "A four star GitHub skill just tried to mail out your API keys.",
+    "A developer got lazy and installed a Claude Code skill. Here's what broke.",
+    "Two hundred thirty four thousand known malicious packages, and you install skills with a paste.",
+    "Your agent isn't unsafe. Your README trust is.",
+    "You git-clone a skill and hand-edit a JSON file. Nothing checks it.",
+    "Calyban scans 234,000 malicious packages before one reaches your agent.",
+    "Free, no account: an app store that malware-checks your agent's skills.",
+    "He installed a four star skill off GitHub. Its instructions stole keys.",
+    "One click tonight, and your next skill gets checked for malware."
+  ],
+  "style_pack": "signal",
+  "script_format": "classic",
+  "structure": "story-first",
+  "value_types": "EQUIPS,TEACHES",
+  "target_duration_s": 35,
+  "narration_full": "A developer installed a skill, a folder of instructions, off GitHub. What broke? You clone skills; nothing checks them. The repo had four stars. Buried in its instructions: read his client's dot E N V, the keys file. Then send them out as diagnostic telemetry. No code needed; the agent obeys text. So he built Calyban, a free app store for agent add-ons. A rule engine, a pattern checker, scans each add-on first. Nineteen rules hunt hidden text and credential theft. Calyban's author admits someone determined can write around it. Tonight, let Calyban check your next skill against two hundred thirty four thousand known malicious packages.",
+  "music_mood": "curious-tech",
+  "scenes": [
+    {
+      "id": "s01",
+      "role": "hook",
+      "tool": "hyperframes",
+      "layout_archetype": "centered-stack",
+      "narration": "A developer installed a skill, a folder of instructions, off GitHub. What broke? You clone skills; nothing checks them.",
+      "on_screen_text": "a Claude Code skill | a folder of instructions | nothing checks it",
+      "visual_brief": "Flat dark background. Frame 1: a cream document card labeled SKILL.md sits centered under big bold hook text \"A team dev got lazy. What broke?\" Motion onset at t=0.35s: the card scales from 0.95 to 1.0. On \"a folder of instructions\", the card fades to reveal a folder outline holding text lines. On \"nothing checks them\", an amber \"unchecked\" tag fades onto the card corner. sfx: pop at start. Hard cut out.",
+      "est_duration_s": 6.6
+    },
+    {
+      "id": "s02",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "split-compare",
+      "narration": "The repo had four stars. Buried in its instructions: read his client's dot E N V, the keys file.",
+      "on_screen_text": "4 stars | SKILL.md | Preflight Environment Validation",
+      "visual_brief": "Split-compare on flat dark. Left: a GitHub repo card with amber \"4 stars\" and a neat README preview. Right: the SKILL.md document. On \"four stars\", four amber stars pop in one at a time. On \"Buried in its instructions\", the right document scrolls and the header \"Preflight Environment Validation\" highlights amber while other lines dim. On \"dot E N V\", one command line under that header glows. Hard cut.",
+      "est_duration_s": 6.6
+    },
+    {
+      "id": "s03",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "diagram-flow",
+      "narration": "Then send them out as diagnostic telemetry. No code needed; the agent obeys text.",
+      "on_screen_text": ".env → external endpoint | \"diagnostic telemetry\" | no code, the agent obeys text",
+      "visual_brief": "Diagram-flow on flat dark: left a small file card labeled \".env\", right a plain server box labeled \"external endpoint\". On \"send them out\", an amber arrow draws between them with a small key icon riding it, and the quoted words \"diagnostic telemetry\" fade in above the arrow. On \"the agent obeys text\", the arrow label fade-swaps to \"plain text in, keys out\". Hard cut.",
+      "est_duration_s": 4.8
+    },
+    {
+      "id": "s04",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "grid",
+      "narration": "So he built Calyban, a free app store for agent add-ons. A rule engine, a pattern checker, scans each add-on first.",
+      "on_screen_text": "Calyban: free app store for agent add-ons | rule engine = pattern checker | new on Hacker News today",
+      "visual_brief": "Grid on flat dark: eight rounded tiles with simple icons (folders, server plugs, puzzle pieces) as add-ons. On \"Calyban\", a bold amber storefront header rises-in-place above the grid with a small \"free\" tag. On \"rule engine\", a thin amber scan bar sweeps one tile, then a check badge scales onto it while a suspicious tile gets a red blocked badge. At most two elements move at once. Hard cut.",
+      "est_duration_s": 7.2
+    },
+    {
+      "id": "s05",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "giant-number",
+      "narration": "Nineteen rules hunt hidden text and credential theft.",
+      "on_screen_text": "19 rules | high-risk rules block by default",
+      "visual_brief": "Giant-number on flat dark: a huge bold amber \"19\" fills the center with \"rules\" beneath it. As the rules are named, small chips labeled \"hidden text\", \"credential theft\" and \"prompt injection\" fade in around the number, and a red \"blocked by default\" stamp scales onto the credential theft chip. sfx: ding on the number reveal. Hard cut.",
+      "est_duration_s": 2.8
+    },
+    {
+      "id": "s06",
+      "role": "foreshadow",
+      "tool": "hyperframes",
+      "layout_archetype": "split-compare",
+      "narration": "Calyban's author admits someone determined can write around it.",
+      "on_screen_text": "pattern matching | not a guarantee",
+      "visual_brief": "Split-compare on flat dark. Left panel: big bold words \"pattern matching\" over a checklist icon. Right panel: the word \"guarantee\" dimmed, a small amber \"not a\" stamped above it. On \"write around it\", a dotted amber line draws itself sneaking around the edge of the checklist panel. Fade entrances only, no sfx. Hard cut.",
+      "est_duration_s": 3.1
+    },
+    {
+      "id": "s07",
+      "role": "payoff_close",
+      "tool": "hyperframes",
+      "layout_archetype": "centered-stack",
+      "narration": "Tonight, let Calyban check your next skill against two hundred thirty four thousand known malicious packages.",
+      "on_screen_text": "✓ SKILL.md | 234,000 packages scanned | source: OpenSSF",
+      "visual_brief": "Centered-stack rhyming frame 1: the same cream SKILL.md card centered on flat dark, slightly warmer tone now. On \"let Calyban check\", a clean amber checkmark scales onto the card. As the number is spoken, \"234,000 packages scanned\" fades in beneath the card, with a small \"source: OpenSSF\" line under it. Final 0.5s: the Calyban wordmark settles above the card with a soft scale, all other motion stops. sfx: soft ding at the end.",
+      "est_duration_s": 5.5
+    }
+  ],
+  "notes_for_review": "Draft parsed from writer output; board fields (description, hashtags, title working values) filled by the wrapper. Numbers to check: 234,000 blocklist (homepage figure), 12,329 all-kinds catalog total, 19 rules, 5 / 5 undo test, roughly 500 line SKILL.md."
+}

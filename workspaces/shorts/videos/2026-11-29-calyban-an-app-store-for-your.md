@@ -2,14 +2,14 @@
 slug: 2026-11-29-calyban-an-app-store-for-your
 workspace: shorts
 title: "Calyban: an app store for your Claude Code skills, with a malware check"
-status: researched
+status: scripted
 pillar: news-react
-structure: ""
+structure: story-first
 format: classic
-style_pack: ""
+style_pack: signal
 value_types: "EQUIPS,TEACHES"
 created: 2026-11-29
-updated: "2026-11-29T12:42:20Z"
+updated: "2026-11-29T13:12:14Z"
 publish_slot: ""
 seo_score: 0
 feedback: ""
@@ -25,7 +25,7 @@ blotato_post_id: ""
 - Radar: [[stages/01-radar/output/2026-11-29-radar]]
 - Ideas: [[stages/02-ideas/output/2026-11-29-ideas]]
 - Research: [[stages/03-research/output/2026-11-29-calyban-an-app-store-for-your-brief]]
-- Script: (filled by stage 04)
+- Script: [[stages/04-script/output/2026-11-29-calyban-an-app-store-for-your-script]]
 - Package: (filled by stage 05)
 - Voice: (filled by stage 06)
 - Render: (filled by stage 07)
@@ -37,3 +37,4 @@ blotato_post_id: ""
 
 ## Build journal
 - 2026-11-29T12:42:20Z researched (unattended 2026-11-29): angle confirmed, 5 sources, validator exit 0; decision: quote 234,000 (homepage) not the HN post's ~250,000, 12,329 labeled all-kinds total, 19-rules claim re-quoted to the blog's own words
+- 2026-11-29T13:12:14Z scripted (unattended 2026-11-29): story-first beat contrarian-take 19-19 on difference; validator 0 blockers, eval gates pass, variety ok; fixes: hook unified to 'A team dev got lazy', hook scene trimmed 8.3 to 6.6 s, B trimmed per writers-run-over rule
