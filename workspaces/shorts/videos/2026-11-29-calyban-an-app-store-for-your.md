@@ -2,14 +2,14 @@
 slug: 2026-11-29-calyban-an-app-store-for-your
 workspace: shorts
 title: "Calyban: install Claude Code skills with a malware check"
-status: building
+status: review
 pillar: news-react
 structure: story-first
 format: classic
 style_pack: signal
 value_types: "EQUIPS,TEACHES"
 created: 2026-11-29
-updated: "2026-11-29T13:15:10Z"
+updated: "2026-11-29T13:32:56Z"
 publish_slot: ""
 seo_score: 88
 feedback: ""
@@ -28,7 +28,7 @@ blotato_post_id: ""
 - Script: [[stages/04-script/output/2026-11-29-calyban-an-app-store-for-your-script]]
 - Package: [[stages/05-package/output/2026-11-29-calyban-an-app-store-for-your-package]]
 - Voice: [[stages/06-voice/output/2026-11-29-calyban-an-app-store-for-your-voice]]
-- Render: (filled by stage 07)
+- Render: [[stages/07-render/output/2026-11-29-calyban-an-app-store-for-your-render]]
 - Publish: (filled by stage 08)
 
 ## Decisions
@@ -41,3 +41,6 @@ blotato_post_id: ""
 - 2026-11-29T13:14:59Z packaged (unattended 2026-11-29): searchable title chosen (day's demand signal is the claude-code-skills query, depth 228); rubric 88; description carries 234,000 + 19 rules + the .env telemetry story, related video links to the Claude Code skills Short; decision: -2 compliance accepted, telemetry quote is verbatim from the author's HN post
 - 2026-11-29T13:15:10Z build start on gn100-83c4
 - 2026-11-29T13:16:08Z 06-voice ok 56s
+- 2026-11-29T13:21:15Z 07-render fail 304s (07-render: scene s01 did not pass HyperFrames inspect after 5 rounds: t=5.37-7.04s (14 samples) content_overlap div.label inside #unchecked-tag "A CLAUDE CODE S)
+- 2026-11-29T13:32:59Z 07-render ok 37.00s: 7 scenes via scene_worker.py, lint True, safe-zone True, loop True, card message_id 413
+- 2026-11-29T13:32:59Z 07-render ok 704s
