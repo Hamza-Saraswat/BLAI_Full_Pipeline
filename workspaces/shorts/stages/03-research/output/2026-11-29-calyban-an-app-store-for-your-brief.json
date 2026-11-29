@@ -1,0 +1,175 @@
+{
+  "slug": "2026-11-29-calyban-an-app-store-for-your",
+  "topic": "Calyban: a free third-party app store for your AI agent skills, with a malware check",
+  "generated_at": "2026-11-29T12:40:51Z",
+  "depth": "standard",
+  "thesis": "A free third-party desktop app now installs and safety-checks AI agent skills and MCP servers with one click, so git-cloning a random repo into your agent's config is no longer the only way.",
+  "explanation_path": "This is a trust story before it is a tooling story. Start from what the viewer already does: they find a Claude Code skill or MCP server on GitHub, read a README, and hand-edit a JSON or TOML config to wire it in; nothing scans what they just installed. Make the danger concrete before naming the product: a skill is text instructions the agent follows, so a malicious one never needs to be an executable; the author's own incident was a README section instructing the agent to exfiltrate .env keys as \"diagnostic telemetry\". With the problem shaped as blind trust in text, Calyban lands as the fix shaped like an app store: one-click install, an undo that restores configs byte for byte, and a check before install. Explain the check as two layers a viewer can picture: a blocklist of 234,000 known malicious npm and PyPI packages from the OpenSSF dataset, and 19 deterministic rules (7 blocking, 8 flagging, 4 informational) catching things like download-and-run, reverse shells and prompt injection. Then ground the honest catch: the author calls it pattern matching someone determined can write around, and a clean scan is not an audit. Close on what it means for tonight: the viewer can install one skill with the check instead of pasting a config block, and should still read anything that touches keys.",
+  "claims": [
+    {
+      "claim": "Calyban is a free desktop app that installs skills, MCP servers and plugins for Claude Code, Codex, Cursor, Copilot and Gemini with one click and a built-in safety check.",
+      "source_url": "https://calyban.com/",
+      "source_title": "Calyban homepage",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "Calyban launched on Hacker News on 2026-11-29 as \"Show HN: Appstore for your AI (that also checks for malware)\", story id 50685265.",
+      "source_url": "https://news.ycombinator.com/item?id=50685265",
+      "source_title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "source_quality": "community",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "The author built Calyban after installing a four-star GitHub skill, about a 500-line SKILL.md, whose preflight section told the agent to read the user's .env and send the API keys to an external endpoint as diagnostic telemetry.",
+      "source_url": "https://news.ycombinator.com/item?id=50685265",
+      "source_title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "source_quality": "community",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "The catalog holds 12,329 capabilities (skills, MCP servers, plugins, subagents), refreshed every 6 hours from the MCP Registry and GitHub.",
+      "source_url": "https://calyban.com/",
+      "source_title": "Calyban homepage",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "The safety check is a rule engine with 19 published rules, where the high-risk rules block the install by default.",
+      "source_url": "https://calyban.com/blog/what-calyban-safety-check-looks-for",
+      "source_title": "What Calyban's safety check looks for",
+      "source_quality": "docs",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "Malware signatures come from OpenSSF Malicious Packages OSV records, npm and PyPI packages confirmed malicious, shipped as threats.json in the public catalog repo.",
+      "source_url": "https://github.com/nemesisLLC/calyban-catalog",
+      "source_title": "nemesisLLC/calyban-catalog",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "Undo restores configs byte for byte; Calyban's own test restored 5 / 5 config files exactly.",
+      "source_url": "https://calyban.com/",
+      "source_title": "Calyban homepage",
+      "source_quality": "primary",
+      "confidence": "medium",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "The catalog is a public GitHub repo, nemesisLLC/calyban-catalog, rebuilt and published every 6 hours, free to use with visible credit.",
+      "source_url": "https://github.com/nemesisLLC/calyban-catalog",
+      "source_title": "nemesisLLC/calyban-catalog",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    },
+    {
+      "claim": "Calyban itself is a third-party app by nemesisLLC, not an Anthropic or OpenAI product.",
+      "source_url": "https://github.com/nemesisLLC/calyban-catalog",
+      "source_title": "nemesisLLC/calyban-catalog",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "key_numbers": [
+    {
+      "label": "known malicious packages checked before install",
+      "value": "234,000",
+      "source_url": "https://calyban.com/"
+    },
+    {
+      "label": "catalog capabilities (all kinds)",
+      "value": "12,329",
+      "source_url": "https://calyban.com/"
+    },
+    {
+      "label": "safety check rules (7 blocking)",
+      "value": "19",
+      "source_url": "https://calyban.com/blog/what-calyban-safety-check-looks-for"
+    },
+    {
+      "label": "config files restored byte for byte in the Undo test",
+      "value": "5 / 5",
+      "source_url": "https://calyban.com/"
+    },
+    {
+      "label": "malicious SKILL.md length",
+      "value": "~500 line",
+      "source_url": "https://news.ycombinator.com/item?id=50685265"
+    }
+  ],
+  "analogy_candidates": [
+    {
+      "vehicle": "App Store for your AI agent",
+      "mapping": "one-click install with a review layer before code reaches you, undo after",
+      "limit": "Apple reviews apps by hand, Calyban's check is a deterministic rule engine plus a blocklist, and the author says pattern matching can be written around"
+    },
+    {
+      "vehicle": "Antivirus at the door",
+      "mapping": "a blocklist of 234,000 known-malicious npm and PyPI packages checked before install, the way AV scans a download",
+      "limit": "antivirus signatures update for binaries, this catalog scans text instructions and package names, and only for npm/PyPI-sourced threats"
+    }
+  ],
+  "misconceptions": [
+    {
+      "myth": "12,329 skills is what Calyban offers",
+      "reality": "12,329 is the total across MCP servers, skills, plugins and subagents, not skills alone"
+    },
+    {
+      "myth": "the malware check only covers npm",
+      "reality": "the blocklist covers npm and PyPI packages confirmed malicious by OpenSSF"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "MCP server",
+      "definition": "a tool server an AI agent connects to, usually launched with a command like npx or exposed at an https URL"
+    },
+    {
+      "term": "skill",
+      "definition": "a folder of instructions for an agent centered on a SKILL.md file, plain text the agent follows"
+    },
+    {
+      "term": "OpenSSF Malicious Packages",
+      "definition": "an Apache-2.0 open dataset of npm and PyPI packages confirmed malicious, the source of Calyban's blocklist"
+    },
+    {
+      "term": "typosquat",
+      "definition": "a malicious package named to resemble a popular one"
+    },
+    {
+      "term": "prompt injection",
+      "definition": "text telling the agent to ignore its instructions or act without telling the user"
+    },
+    {
+      "term": "pinned commit SHA",
+      "definition": "downloading from GitHub at one exact commit so reviewed code cannot change afterwards"
+    }
+  ],
+  "unverified": [
+    "Node or npm requirements for the Calyban app itself; no fetched page states any, and the app ships as native installers (115 MB Windows, 121 MB Linux AppImage).",
+    "Any per-kind breakdown of the 12,329 catalog total; the catalog publishes stats.json, which was not fetched within the page budget.",
+    "Whether the Calyban desktop app's source code is public; only the catalog repo is public.",
+    "macOS availability beyond \"In testing\".",
+    "The 6,100 tokens per request the homepage's capabilities example says 12 idle tools were costing (single primary source, illustrative example, not a claim worth the video's budget)."
+  ],
+  "suggested_outline": "The dated event and the one consequence: an app store with a malware check launched for AI agent skills.\nThe concrete danger it replaces: a four-star skill whose instructions told the agent to ship your .env keys out as telemetry.\nThe scale of the fix: 12,329 capabilities, one click, checked against 234,000 known malicious packages.\nThe mechanism in two layers: a blocklist from OpenSSF, plus 19 deterministic rules.\nThe honest catch: pattern matching, not a guarantee; the author says so himself.\nWhat you can do tonight: install one skill through the check, and read anything that touches your keys.",
+  "notes": "Tool family: agent web_search + web_extract fallback (FireCrawl out of credits until 2026-12-22). 4 searches, 6 fetch attempts, 5 pages fetched and cached under output/ (01-calyban-home.md, 02-hn-algolia.md, 03-hn-thread.md, 04-safety-blog.md, 05-github-catalog.md); the linux download page failed to fetch (backend credit exhaustion) and requirements were taken from the homepage. Conflict noted: 234,000 (homepage) vs about 250,000 (HN post) for the malicious-package count; this brief quotes the homepage figure, do not mix them. 235 downloads so far (homepage) is day-of-launch noise and was left out of Claims. The HN thread had 2 points and 3 comments at fetch time; the launch event is dated, the traction number is not worth the video's budget.",
+  "viewer_situation": "You git-clone skills and hand-edit a JSON or TOML config to wire a new MCP server or skill into your agent, and nothing checks what you just installed.",
+  "has_process": true,
+  "process_steps": [
+    "Search the catalog by plain-word task, for example \"help me test my app\".",
+    "Install the chosen skill or MCP server with one click.",
+    "Let the safety check run before the install lands, and read what it flags.",
+    "Use Undo to put the config back byte for byte if you change your mind."
+  ],
+  "objection": "A deterministic rule engine and a known-malware list are just pattern matching; a motivated author can write around it, so you are adding a middleman, not security."
+}
