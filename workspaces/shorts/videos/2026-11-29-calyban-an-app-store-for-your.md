@@ -40,3 +40,4 @@ blotato_post_id: ""
 - 2026-11-29T13:12:14Z scripted (unattended 2026-11-29): story-first beat contrarian-take 19-19 on difference; validator 0 blockers, eval gates pass, variety ok; fixes: hook unified to 'A team dev got lazy', hook scene trimmed 8.3 to 6.6 s, B trimmed per writers-run-over rule
 - 2026-11-29T13:14:59Z packaged (unattended 2026-11-29): searchable title chosen (day's demand signal is the claude-code-skills query, depth 228); rubric 88; description carries 234,000 + 19 rules + the .env telemetry story, related video links to the Claude Code skills Short; decision: -2 compliance accepted, telemetry quote is verbatim from the author's HN post
 - 2026-11-29T13:15:10Z build start on gn100-83c4
+- 2026-11-29T13:16:08Z 06-voice ok 56s

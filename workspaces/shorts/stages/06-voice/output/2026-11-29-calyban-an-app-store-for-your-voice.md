@@ -1,26 +1,30 @@
 # Voice: 2026-11-29-calyban-an-app-store-for-your
 
-Stage 04 wrote the spoken-form narration into this stage's output as its input
-contract (`[slug]-narration.txt`, `[slug]-narration.norm.json`, written by
-`skills/script-gates/scripts/normalize_narration.py`).
-
-The voice run itself (chatterbox synthesis, whisper alignment, captions, QA)
-runs on the DGX Spark via `build/build.py --once` once the hub note reaches
-`ready-to-build`. This note exists only to fill the hub Artifacts link while
-that run is pending; the table below will be overwritten by the Spark's own
-`[slug]-voice.md` report when voice completes.
+Stage 06-voice on gn100-83c4 at 2026-11-29T13:16:08Z. Audio lives in `$BLAI_BUILD_DIR/2026-11-29-calyban-an-app-store-for-your/voice/` (binaries are never committed).
 
 | Field | Value |
 |-------|-------|
 | Format | short |
-| Engine | chatterbox (pending Spark run) |
-| Words | 106 |
-| Normalizer scenes changed | 0 |
-| Status | pending Spark build |
+| Engine | chatterbox |
+| Duration | 36.0 s |
+| Words per second | 2.944 |
+| Characters | 642 |
+| Chunks | 2 |
+| Model | chatterbox |
+| Alignment | whisper |
+| Credits estimate | 0 |
+| WER | 0.077 (threshold 0.03) |
+| QA | pass |
 
-## Files (inputs, committed)
+## Mismatches
+- at 5.1 s: expected "clone", heard "cloned"
+- at 10.8 s: expected "client's dot", heard "clients"
+- at 18.5 s: expected "calyban", heard "caliban"
+- at 27.7 s: expected "calyban's", heard "caliban's"
+- at 29.8 s: expected "write", heard "ride"
+- at 31.6 s: expected "calyban", heard "caliban"
+- at 33.7 s: expected "thousand", heard "zero"
 
-`2026-11-29-calyban-an-app-store-for-your-narration.txt`,
-`2026-11-29-calyban-an-app-store-for-your-narration.norm.json`
+## Files
 
-Audio and alignment artifacts live in `$BLAI_BUILD_DIR/2026-11-29-calyban-an-app-store-for-your/voice/` once rendered (binaries are never committed).
+`narration.wav`, `alignment.json`, `captions.json`, `captions.srt`, `transcript.json`, `qa.json`, `voice.json`
