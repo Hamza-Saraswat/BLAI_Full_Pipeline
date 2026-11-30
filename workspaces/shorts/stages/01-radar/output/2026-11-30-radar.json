@@ -1,0 +1,812 @@
+[
+  {
+    "id": "github-147ccb77d3",
+    "title": "llama.cpp b12859",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+    "source": "github",
+    "published_at": "2026-11-30T11:31:44Z",
+    "signals": {
+      "repo": "ggml-org/llama.cpp",
+      "tag": "b12859",
+      "prerelease": true,
+      "signal": 0.5,
+      "signal_parts": {
+        "release": 0.4,
+        "notes": 0.1
+      },
+      "decay": 0.9929,
+      "age_h": 0.5,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:llama.cpp",
+      "group": "how-to"
+    },
+    "products": [
+      "llama.cpp"
+    ],
+    "summary": "<details open> ggml : clean up FA bias API (#33178) * ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and r",
+    "why_now": "Shipped: ggml-org/llama.cpp b12859 released (pre-release), 0 h ago",
+    "score": 57
+  },
+  {
+    "id": "hn-66e0b9c903",
+    "title": "Show HN: Flat fee inference limited by speed, not tokens",
+    "url": "https://wideband.dev/app?promo=HACKERNEWS",
+    "source": "hn",
+    "published_at": "2026-11-29T18:35:17Z",
+    "signals": {
+      "points": 28,
+      "num_comments": 36,
+      "signal": 0.629,
+      "signal_parts": {
+        "points": 0.59,
+        "comments": 0.72
+      },
+      "decay": 0.7775,
+      "age_h": 17.4,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:Claude",
+      "group": "news-react"
+    },
+    "products": [
+      "Claude"
+    ],
+    "summary": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.<p>But for that to happen you can&#x27;t be reselling Claude tokens as you&#x27;ll just be crus",
+    "why_now": "Shipped: 28 points, 36 comments on HN, 17 h ago",
+    "score": 57
+  },
+  {
+    "id": "github-77374a9e7e",
+    "title": "llama.cpp b12858",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+    "source": "github",
+    "published_at": "2026-11-30T08:27:19Z",
+    "signals": {
+      "repo": "ggml-org/llama.cpp",
+      "tag": "b12858",
+      "prerelease": true,
+      "signal": 0.5,
+      "signal_parts": {
+        "release": 0.4,
+        "notes": 0.1
+      },
+      "decay": 0.9498,
+      "age_h": 3.6,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:llama.cpp",
+      "group": "how-to"
+    },
+    "products": [
+      "llama.cpp",
+      "Llama",
+      "Apple"
+    ],
+    "summary": "<details open> sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035) Co-authored-by: cwriter <cwriter@localhost> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/73952209> **macOS/iOS:** - [macOS Apple Silicon (arm64)",
+    "why_now": "Shipped: ggml-org/llama.cpp b12858 released (pre-release), 4 h ago",
+    "score": 55
+  },
+  {
+    "id": "github-3171f47960",
+    "title": "llama.cpp b12857",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+    "source": "github",
+    "published_at": "2026-11-30T07:49:17Z",
+    "signals": {
+      "repo": "ggml-org/llama.cpp",
+      "tag": "b12857",
+      "prerelease": true,
+      "signal": 0.5,
+      "signal_parts": {
+        "release": 0.4,
+        "notes": 0.1
+      },
+      "decay": 0.9412,
+      "age_h": 4.2,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:llama.cpp",
+      "group": "how-to"
+    },
+    "products": [
+      "llama.cpp"
+    ],
+    "summary": "<details open> vulkan: fold verify tokens and GQA heads into one flash-attention row tile (#30190) * vulkan: fold verify tokens and GQA heads into one flash-attention row tile * vulkan: enable shape-gated query-token folding * vulkan: port folding to CM2 fa shader * Update scaling of accumulator in ",
+    "why_now": "Shipped: ggml-org/llama.cpp b12857 released (pre-release), 4 h ago",
+    "score": 55
+  },
+  {
+    "id": "hn-c13346ae71",
+    "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+    "url": "https://news.ycombinator.com/item?id=50695664",
+    "source": "hn",
+    "published_at": "2026-11-30T04:12:57Z",
+    "signals": {
+      "points": 28,
+      "num_comments": 10,
+      "signal": 0.556,
+      "signal_parts": {
+        "points": 0.59,
+        "comments": 0.478
+      },
+      "decay": 0.8934,
+      "age_h": 7.8,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "enterprise-privacy"
+    },
+    "products": [],
+    "summary": "Want to buy some used server hardware and do MOE for myself at home.",
+    "why_now": "Discussed: 28 points, 10 comments on HN, 8 h ago",
+    "score": 42
+  },
+  {
+    "id": "hn-1d424385b8",
+    "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+    "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+    "source": "hn",
+    "published_at": "2026-11-30T07:37:50Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 1,
+      "signal": 0.176,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.138
+      },
+      "decay": 0.9386,
+      "age_h": 4.4,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Changed",
+      "relevance": "product:DeepSeek",
+      "group": "how-to"
+    },
+    "products": [
+      "DeepSeek"
+    ],
+    "summary": "",
+    "why_now": "Changed: 2 points, 1 comments on HN, 4 h ago",
+    "score": 29
+  },
+  {
+    "id": "hn-ffbde65fb8",
+    "title": "Run DeepSeek v4.1 1017 Flash(2-bit) on a single 80GB VRAM GPU at 100 tok/s",
+    "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100",
+    "source": "hn",
+    "published_at": "2026-11-29T22:18:10Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 2,
+      "signal": 0.2,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.219
+      },
+      "decay": 0.8203,
+      "age_h": 13.7,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Measured",
+      "relevance": "product:DeepSeek",
+      "group": "how-to"
+    },
+    "products": [
+      "DeepSeek"
+    ],
+    "summary": "",
+    "why_now": "Measured: 2 points, 2 comments on HN, 14 h ago",
+    "score": 29
+  },
+  {
+    "id": "hn-1aa96817d7",
+    "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84",
+    "source": "hn",
+    "published_at": "2026-11-30T09:32:34Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 0,
+      "signal": 0.135,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.0
+      },
+      "decay": 0.9649,
+      "age_h": 2.5,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Measured",
+      "relevance": "product:Ryzen AI",
+      "group": "how-to"
+    },
+    "products": [
+      "Ryzen AI",
+      "Qwen"
+    ],
+    "summary": "",
+    "why_now": "Measured: 2 points, 0 comments on HN, 2 h ago",
+    "score": 26
+  },
+  {
+    "id": "hn-83e1f7022e",
+    "title": "Jailbroken Hermes Agent Using DeepSeek Model Enables European Data-Theft Spree",
+    "url": "https://epyhia.com/jailbroken-hermes-agent-using-deepseek-model-enables-nine-day-european",
+    "source": "hn",
+    "published_at": "2026-11-29T14:14:22Z",
+    "signals": {
+      "points": 3,
+      "num_comments": 0,
+      "signal": 0.17,
+      "signal_parts": {
+        "points": 0.243,
+        "comments": 0.0
+      },
+      "decay": 0.7301,
+      "age_h": 21.8,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Changed",
+      "relevance": "product:DeepSeek",
+      "group": "how-to"
+    },
+    "products": [
+      "DeepSeek"
+    ],
+    "summary": "",
+    "why_now": "Changed: 3 points, 0 comments on HN, 22 h ago",
+    "score": 26
+  },
+  {
+    "id": "hn-11f98e004b",
+    "title": "Show HN: On Simulating LLMs on Optical Hardware",
+    "url": "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator",
+    "source": "hn",
+    "published_at": "2026-11-29T20:06:17Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 0,
+      "signal": 0.135,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.0
+      },
+      "decay": 0.7947,
+      "age_h": 15.9,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:SmolLM",
+      "group": "how-to"
+    },
+    "products": [
+      "SmolLM"
+    ],
+    "summary": "In this (small) experiment I have tried to encode the SmolLM2 model weights as waveguide lengths in an attempt towards bringing optical computing for language modeling.",
+    "why_now": "Shipped: 2 points, 0 comments on HN, 16 h ago",
+    "score": 24
+  },
+  {
+    "id": "hn-f1ce52a738",
+    "title": "Show HN: An IRC Bouncer for Meshtastic",
+    "url": "https://github.com/fiskeben/meshtastik",
+    "source": "hn",
+    "published_at": "2026-11-29T19:49:52Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.7916,
+      "age_h": 16.2,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:Claude",
+      "group": "news-react"
+    },
+    "products": [
+      "Claude"
+    ],
+    "summary": "I made an IRC bouncer that acts as a proxy to Meshtastic so that I can send and receive messages with an IRC client.<p>Disclaimer: yes, this project makes heavy use of LLM in development. That&#x27;s besides the point.<p>It started out as a spur of the moment idea to let Claude replicate the Meshtas",
+    "why_now": "Shipped: 1 points, 0 comments on HN, 16 h ago",
+    "score": 21
+  },
+  {
+    "id": "hn-af946f9725",
+    "title": "Why JSON escaping broke llama.cpp prompt lookup (79% -> 11%), but not native MTP",
+    "url": "https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/",
+    "source": "hn",
+    "published_at": "2026-11-29T13:17:29Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.7202,
+      "age_h": 22.7,
+      "source_weight": 1.0,
+      "product_bonus": 0.15,
+      "why_now_kind": "Broke",
+      "relevance": "product:llama.cpp",
+      "group": "how-to"
+    },
+    "products": [
+      "llama.cpp"
+    ],
+    "summary": "",
+    "why_now": "Broke: 1 points, 0 comments on HN, 23 h ago",
+    "score": 20
+  },
+  {
+    "id": "hf-3f56ace30f",
+    "title": "XingChen-AGI/Xing4.1-Preview-NVFP4",
+    "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
+    "source": "hf",
+    "published_at": "2026-11-23T02:46:05Z",
+    "signals": {
+      "pipeline_tag": "text-generation",
+      "likes": 237,
+      "downloads": 1592,
+      "trendingScore": 75.5,
+      "lists": [
+        "trending"
+      ],
+      "signal": 0.681,
+      "signal_parts": {
+        "trending": 0.571,
+        "likes": 0.792,
+        "downloads": 0.534
+      },
+      "decay": 0.0773,
+      "age_h": 177.3,
+      "source_weight": 0.9,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:NVFP4",
+      "group": "how-to"
+    },
+    "products": [
+      "NVFP4",
+      "Hugging Face"
+    ],
+    "summary": "text-generation model on Hugging Face, 237 likes, 1.6k downloads, trending score 75, created 2026-11-23",
+    "why_now": "Shipped: new on Hugging Face (text-generation), 237 likes, 1.6k downloads, trending score 75, 7 d ago",
+    "score": 19
+  },
+  {
+    "id": "hn-a0bc2f40d2",
+    "title": "Ask HN: What does the future of AI look like?",
+    "url": "https://news.ycombinator.com/item?id=50695640",
+    "source": "hn",
+    "published_at": "2026-11-30T04:08:09Z",
+    "signals": {
+      "points": 3,
+      "num_comments": 2,
+      "signal": 0.236,
+      "signal_parts": {
+        "points": 0.243,
+        "comments": 0.219
+      },
+      "decay": 0.8924,
+      "age_h": 7.9,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:ai",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "tl;dr Will AI destroy the job market, destroy humanity, or destroy the economy (The bubble pops).<p>With all the &quot;doom hype&quot; and constant looming threat that LLMs appear to pose, I&#x27;m wondering what you guys think? I consider myself pretty well versed in programming and AI (though not",
+    "why_now": "Discussed: 3 points, 2 comments on HN, 8 h ago",
+    "score": 18
+  },
+  {
+    "id": "hf-9dc3bbb2d9",
+    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "source": "hf",
+    "published_at": "2026-11-20T20:42:23Z",
+    "signals": {
+      "pipeline_tag": "image-text-to-text",
+      "likes": 1178,
+      "downloads": 1626620,
+      "trendingScore": 193.5,
+      "lists": [
+        "trending"
+      ],
+      "signal": 0.847,
+      "signal_parts": {
+        "trending": 0.693,
+        "likes": 1.0,
+        "downloads": 1.0
+      },
+      "decay": 0.05,
+      "age_h": 231.3,
+      "source_weight": 0.9,
+      "product_bonus": 0.15,
+      "why_now_kind": "Shipped",
+      "relevance": "product:GGUF",
+      "group": "how-to"
+    },
+    "products": [
+      "GGUF",
+      "Hugging Face"
+    ],
+    "summary": "image-text-to-text model on Hugging Face, 1.2k likes, 1.6M downloads, trending score 193, created 2026-11-20",
+    "why_now": "Shipped: new on Hugging Face (image-text-to-text), 1.2k likes, 1.6M downloads, trending score 193, 10 d ago",
+    "score": 18
+  },
+  {
+    "id": "hn-13a1271748",
+    "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+    "url": "https://www.marginalintelligence.com/posts/malama-model",
+    "source": "hn",
+    "published_at": "2026-11-30T02:01:39Z",
+    "signals": {
+      "points": 3,
+      "num_comments": 1,
+      "signal": 0.211,
+      "signal_parts": {
+        "points": 0.243,
+        "comments": 0.138
+      },
+      "decay": 0.8656,
+      "age_h": 10.0,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 3 points, 1 comments on HN, 10 h ago",
+    "score": 16
+  },
+  {
+    "id": "hn-b9d0054fc0",
+    "title": "Would you pay for a trip planner now that LLMs are free?",
+    "url": "https://news.ycombinator.com/item?id=50688978",
+    "source": "hn",
+    "published_at": "2026-11-29T15:42:02Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 4,
+      "signal": 0.231,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.321
+      },
+      "decay": 0.7457,
+      "age_h": 20.3,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Broke",
+      "relevance": "topic:ai",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "LLMs give you a decent day trips for free. So I am trying if anyone would still pay for a trip planner, or this only works as a free tool. When I used AI planners on real trips, they break on the details : 1. Timings not adjusted according to logistics 2. No&#x2F;incorrect time to spend at a POI 3.",
+    "why_now": "Broke: 2 points, 4 comments on HN, 20 h ago",
+    "score": 15
+  },
+  {
+    "id": "hf-82ff056292",
+    "title": "ai-sage/GigaAM-v4",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4",
+    "source": "hf",
+    "published_at": "2026-11-26T23:28:13Z",
+    "signals": {
+      "pipeline_tag": "automatic-speech-recognition",
+      "likes": 104,
+      "downloads": 4422,
+      "trendingScore": 78.0,
+      "lists": [
+        "trending"
+      ],
+      "signal": 0.624,
+      "signal_parts": {
+        "trending": 0.575,
+        "likes": 0.674,
+        "downloads": 0.608
+      },
+      "decay": 0.295,
+      "age_h": 84.5,
+      "source_weight": 0.9,
+      "product_bonus": 0.0,
+      "why_now_kind": "Shipped",
+      "relevance": "product:Hugging Face",
+      "group": "news-react"
+    },
+    "products": [
+      "Hugging Face"
+    ],
+    "summary": "automatic-speech-recognition model on Hugging Face, 104 likes, 4.4k downloads, trending score 78, created 2026-11-26",
+    "why_now": "Shipped: new on Hugging Face (automatic-speech-recognition), 104 likes, 4.4k downloads, trending score 78, 4 d ago",
+    "score": 14
+  },
+  {
+    "id": "hn-9c14108168",
+    "title": "Crawling individual hiring posts on X/LinkedIn with BERT instead of an LLM",
+    "url": "https://github.com/samyak112/Good-Job",
+    "source": "hn",
+    "published_at": "2026-11-30T07:28:31Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 0,
+      "signal": 0.135,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.0
+      },
+      "decay": 0.9365,
+      "age_h": 4.5,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "comparison"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 2 points, 0 comments on HN, 5 h ago",
+    "score": 11
+  },
+  {
+    "id": "hn-97a6434a7e",
+    "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+    "url": "https://github.com/onlychaos420/Evolve-guardian",
+    "source": "hn",
+    "published_at": "2026-11-29T19:15:18Z",
+    "signals": {
+      "points": 3,
+      "num_comments": 0,
+      "signal": 0.17,
+      "signal_parts": {
+        "points": 0.243,
+        "comments": 0.0
+      },
+      "decay": 0.785,
+      "age_h": 16.8,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:ai",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 3 points, 0 comments on HN, 17 h ago",
+    "score": 11
+  },
+  {
+    "id": "hn-4b6162fdcf",
+    "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
+    "url": "https://github.com/MrRetslav/veltra-public",
+    "source": "hn",
+    "published_at": "2026-11-29T16:34:40Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 0,
+      "signal": 0.135,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.0
+      },
+      "decay": 0.7552,
+      "age_h": 19.4,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:inference",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 2 points, 0 comments on HN, 19 h ago",
+    "score": 9
+  },
+  {
+    "id": "hn-7a1a67c6b8",
+    "title": "Jobhose - LLM augmented job aggregator for engineers",
+    "url": "https://jobhose.com/",
+    "source": "hn",
+    "published_at": "2026-11-29T16:39:52Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 1,
+      "signal": 0.126,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.138
+      },
+      "decay": 0.7562,
+      "age_h": 19.4,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 1 points, 1 comments on HN, 19 h ago",
+    "score": 8
+  },
+  {
+    "id": "hn-0ed4f64832",
+    "title": "Local LLMs on 12 GB of VRAM: what fits and how fast",
+    "url": "https://thestacksentinel.com/lab/12gb-vram/",
+    "source": "hn",
+    "published_at": "2026-11-29T15:03:05Z",
+    "signals": {
+      "points": 2,
+      "num_comments": 0,
+      "signal": 0.135,
+      "signal_parts": {
+        "points": 0.192,
+        "comments": 0.0
+      },
+      "decay": 0.7388,
+      "age_h": 21.0,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:vram",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 2 points, 0 comments on HN, 21 h ago",
+    "score": 8
+  },
+  {
+    "id": "hn-f626801da3",
+    "title": "Homomorphic Encrypted LLM",
+    "url": "https://belfortlabs.com/blog/bel-0",
+    "source": "hn",
+    "published_at": "2026-11-30T10:49:27Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.9829,
+      "age_h": 1.2,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 1 points, 0 comments on HN, 1 h ago",
+    "score": 7
+  },
+  {
+    "id": "hn-21aa5078a5",
+    "title": "Bel-0 is the first end-to-end encrypted LLM",
+    "url": "https://bel.belfortlabs.com/about",
+    "source": "hn",
+    "published_at": "2026-11-30T10:42:08Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.9812,
+      "age_h": 1.3,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 1 points, 0 comments on HN, 1 h ago",
+    "score": 7
+  },
+  {
+    "id": "hn-16f52e6a23",
+    "title": "HN: Sigvard - Goal-driven workflows for LLM fine-tuning",
+    "url": "https://tour.sigvard.ai/guided-scenarios/",
+    "source": "hn",
+    "published_at": "2026-11-30T07:48:46Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.9411,
+      "age_h": 4.2,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Discussed",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Discussed: 1 points, 0 comments on HN, 4 h ago",
+    "score": 7
+  },
+  {
+    "id": "hn-7fda4d0d01",
+    "title": "Show HN: Sibuna - A FOSS easy clustered load balancer to protect from AI bots",
+    "url": "https://github.com/insanai/sibuna",
+    "source": "hn",
+    "published_at": "2026-11-30T03:26:08Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.8834,
+      "age_h": 8.6,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Shipped",
+      "relevance": "topic:ai",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "Hi Everyone,<p>I have been using haproxy for my work, but then to implement Web Application Firewall and also to protect from AI bot attacks its bit harder to do with plugins. So initially I built sibuna as an experiment to learn zig (later moved to rust due to the way community treated my work and",
+    "why_now": "Shipped: 1 points, 0 comments on HN, 9 h ago",
+    "score": 6
+  },
+  {
+    "id": "hn-2058a42157",
+    "title": "Show HN: AAMT v0.7 - Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+    "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
+    "source": "hn",
+    "published_at": "2026-11-29T18:22:55Z",
+    "signals": {
+      "points": 1,
+      "num_comments": 0,
+      "signal": 0.085,
+      "signal_parts": {
+        "points": 0.121,
+        "comments": 0.0
+      },
+      "decay": 0.7752,
+      "age_h": 17.6,
+      "source_weight": 1.0,
+      "product_bonus": 0.0,
+      "why_now_kind": "Shipped",
+      "relevance": "topic:llm",
+      "group": "news-react"
+    },
+    "products": [],
+    "summary": "",
+    "why_now": "Shipped: 1 points, 0 comments on HN, 18 h ago",
+    "score": 6
+  }
+]
