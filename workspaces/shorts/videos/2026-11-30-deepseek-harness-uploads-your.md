@@ -2,14 +2,14 @@
 slug: 2026-11-30-deepseek-harness-uploads-your
 workspace: shorts
 title: DeepSeek Harness uploads your session logs by default
-status: building
+status: review
 pillar: news-react
 structure: worked-example
 format: classic
 style_pack: terminal
 value_types: "EQUIPS,REFRAMES"
 created: 2026-11-30
-updated: "2026-11-30T13:40:10Z"
+updated: "2026-11-30T13:56:49Z"
 publish_slot: ""
 seo_score: 88
 feedback: ""
@@ -28,7 +28,7 @@ blotato_post_id: ""
 - Script: [[stages/04-script/output/2026-11-30-deepseek-harness-uploads-your-script]]
 - Package: [[stages/05-package/output/2026-11-30-deepseek-harness-uploads-your-package]]
 - Voice: [[stages/06-voice/output/2026-11-30-deepseek-harness-uploads-your-voice]]
-- Render: (filled by stage 07)
+- Render: [[stages/07-render/output/2026-11-30-deepseek-harness-uploads-your-render]]
 - Publish: (filled by stage 08)
 
 ## Decisions
@@ -39,3 +39,6 @@ blotato_post_id: ""
 - 2026-11-30T13:38:19Z packaged (unattended 2026-11-30): searchable title chosen (day's demand signal is the deepseek-harness query, depth 229); rubric 88; description carries the 8 MiB cap, the suspected framing and the one-switch fix, related video links to the DeepSeek V4.1 Flash KV cache Short
 - 2026-11-30T13:40:10Z build start on gn100-83c4
 - 2026-11-30T13:41:09Z 06-voice ok 56s
+- 2026-11-30T13:53:46Z 07-render fail 755s (07-render: scene s05 did not pass HyperFrames inspect after 5 rounds: t=1.9-6.81s (44 samples) content_overlap #hook-2 inside #lab-r "WITH SHIPPED" — Two text b)
+- 2026-11-30T13:56:52Z 07-render ok 36.30s: 6 scenes via scene_worker.py, lint True, safe-zone True, loop True, card message_id 416
+- 2026-11-30T13:56:52Z 07-render ok 185s
