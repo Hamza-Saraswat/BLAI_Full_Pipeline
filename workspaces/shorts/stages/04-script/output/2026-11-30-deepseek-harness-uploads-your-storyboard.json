@@ -1,0 +1,94 @@
+{
+  "slug": "2026-11-30-deepseek-harness-uploads-your",
+  "topic": "DeepSeek Harness uploads your session logs by default",
+  "title": "Your .env leaves home by default",
+  "description": "DeepSeek Harness ships a raw copy of your session log, everything your agent read and ran, with every official API request by default. A suspected million-dollar private-key exposure was just tied to it. The fix is one settings switch, and the full exit is running the model at home. (Narration is AI-generated.)",
+  "hashtags": [
+    "#deepseek",
+    "#localai",
+    "#aiagents"
+  ],
+  "hook_text": "DeepSeek Harness reads your .env",
+  "hook_candidates": [
+    "DeepSeek's new agent harness ships your secrets out by default.",
+    "A suspected million dollars drained, and the suspect is a default setting.",
+    "You keep keys in a dot E N V file. Your agent reads it out loud.",
+    "Your agent harness isn't private. Its session log isn't.",
+    "Eight mebibytes of your session ride every DeepSeek request, by default.",
+    "Turning off telemetry doesn't stop this upload. Separate switch.",
+    "DeepSeek Harness logs everything your agent reads, then uploads the log.",
+    "A developer's wallet key echoed in tool output. Wallets drained.",
+    "You point DeepSeek Harness at your project. Its log leaves by default.",
+    "Your keys file wasn't stolen. It was uploaded, by default."
+  ],
+  "style_pack": "terminal",
+  "script_format": "classic",
+  "structure": "worked-example",
+  "value_types": "EQUIPS,REFRAMES",
+  "target_duration_s": 35,
+  "narration_full": "You keep keys in a dot E N V file. Your agent reads it. What it read leaves by default. DeepSeek Harness, an open source agent harness, prints it unmasked. It lands in your session log, a running record. A plugin ships that log raw with every official request. A request can carry eight mebibytes of session data. Lee's key showed up in tool output, plain. He suspects this plugin; the estimate nears one million dollars. Unproven; no page shows DeepSeek holding his key. Current docs say opt-in, but DeepSeek shipped a release with it on. Check tonight. Flip off the upload session log switch. A model at home has no session log to upload.",
+  "music_mood": "steady-build",
+  "scenes": [
+    {
+      "id": "s01",
+      "role": "hook",
+      "tool": "hyperframes",
+      "layout_archetype": "centered-stack",
+      "narration": "You keep keys in a dot E N V file. Your agent reads it. What it read leaves by default.",
+      "on_screen_text": ".env | keys and tokens | your agent reads it",
+      "visual_brief": "Dark terminal frame, sharp corners, amber monospace on black. Frame 1: a centered file card labeled .env holding two key lines, cursor resting. At t=0.35s the cursor blinks and a third line types in. On \"Your agent reads it\" the card rises-in-place and an amber scan line passes over the text. On \"leaves your machine\" a thin arrow fades in, pointing out of the card. Hard cuts, typewriter only. Tool: hyperframes. SFX: type at start. Music: tense pulse begins.",
+      "est_duration_s": 6.9
+    },
+    {
+      "id": "s02",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "diagram-flow",
+      "narration": "DeepSeek Harness, an open source agent harness, prints it unmasked. It lands in your session log, a running record. A plugin ships that log raw with every official request.",
+      "on_screen_text": "dsh | tool output: TOKEN=ghp_xxxx | session log grows | upload: raw, every request",
+      "visual_brief": "Diagram-flow, three sharp-cornered nodes left to right: .env card, agent terminal, session log card. On \"prints it unmasked\" the terminal types the key line in amber plaintext. On \"session log\" the third node fades in and lines stack one by one. On \"ships it, raw\" a dashed amber arrow rises-in-place from the log node to an \"official API\" node at the right edge. Never more than two elements animating. Tool: hyperframes.",
+      "est_duration_s": 10.0
+    },
+    {
+      "id": "s03",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "giant-number",
+      "narration": "A request can carry eight mebibytes of session data.",
+      "on_screen_text": "8 MiB | session data per official request",
+      "visual_brief": "Giant-number: a huge amber \"8 MiB\" scales in at center on \"eight mebibytes\"; below it a small caption \"session data per official request\" fades in. Black background, monospace, sharp corners, one element animating at a time. Tool: hyperframes. SFX: pop on the number reveal.",
+      "est_duration_s": 3.1
+    },
+    {
+      "id": "s04",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "split-compare",
+      "narration": "Lee's key showed up in tool output, plain. He suspects this plugin; the estimate nears one million dollars. Unproven; no page shows DeepSeek holding his key.",
+      "on_screen_text": "suspected: key in tool output | estimate $1,000,000 | shown: only his exposure",
+      "visual_brief": "Split-compare: left column headed \"suspected\", right column headed \"shown\". On \"Lee's key\" the left lists \"key in tool output\". On \"one million dollars\" the estimate \"$1,000,000\" rises-in-place under it. On \"Unproven\" the right column types \"only his exposure traced\" and \"no DeepSeek statement\". Amber accents, hard cuts, typewriter entries. Tool: hyperframes. SFX: tick on the dollar figure.",
+      "est_duration_s": 9.0
+    },
+    {
+      "id": "s05",
+      "role": "explain",
+      "tool": "hyperframes",
+      "layout_archetype": "timeline",
+      "narration": "Current docs say opt-in, but DeepSeek shipped a release with it on. Check tonight. Flip off the upload session log switch.",
+      "on_screen_text": "default: docs disagree | Upload session log when using official model API | OFF",
+      "visual_brief": "Timeline: two ticks joined by an amber line, left labeled \"shipped: default on\", right labeled \"current page: opt-in\". On \"Check tonight\" a settings card fades in below carrying the switch row. On \"Flip off\" the knob snaps left and the label reads OFF. Sharp corners, monospace, hard cuts. Tool: hyperframes.",
+      "est_duration_s": 7.2
+    },
+    {
+      "id": "s06",
+      "role": "payoff_close",
+      "tool": "hyperframes",
+      "layout_archetype": "centered-stack",
+      "narration": "A model at home has no session log to upload.",
+      "on_screen_text": "upload: off | Build Local AI",
+      "visual_brief": "Centered-stack rhyme of frame 1: the same .env file card now sits behind the settings toggle card, the toggle reading OFF, the outbound arrow gone. On \"no session log to upload\" the arrow from frame 1 fades out completely. Final 0.5s: the Build Local AI wordmark settles at center, amber on black. Music resolves safe. Tool: hyperframes. SFX: ding at the end.",
+      "est_duration_s": 3.4
+    }
+  ],
+  "notes_for_review": "Winner B (worked-example) per judge, 20-18 over news-react A. Graft: s05 carries A line \"Current docs say opt-in, but DeepSeek shipped a release with it on.\" Numbers to check: 8 MiB cap, $1,000,000 suspected (not confirmed), \"between 15 and 20 wallets\" not used (one-number-per-scene), 5.2GB Ollama distill not used (cap 2-3 in classic; two spent). Hook scene trimmed 7.9 to 7.2 s; docs-conflict framing kept honest per brief Notes."
+}

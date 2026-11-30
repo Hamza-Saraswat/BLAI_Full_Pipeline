@@ -2,14 +2,14 @@
 slug: 2026-11-30-deepseek-harness-uploads-your
 workspace: shorts
 title: DeepSeek Harness uploads your session logs by default
-status: researched
+status: scripted
 pillar: news-react
-structure: ""
+structure: worked-example
 format: classic
-style_pack: ""
+style_pack: terminal
 value_types: "EQUIPS,REFRAMES"
 created: 2026-11-30
-updated: "2026-11-30T12:51:59Z"
+updated: "2026-11-30T13:37:17Z"
 publish_slot: ""
 seo_score: 0
 feedback: ""
@@ -25,7 +25,7 @@ blotato_post_id: ""
 - Radar: [[stages/01-radar/output/2026-11-30-radar]]
 - Ideas: [[stages/02-ideas/output/2026-11-30-ideas]]
 - Research: [[stages/03-research/output/2026-11-30-deepseek-harness-uploads-your-brief]]
-- Script: (filled by stage 04)
+- Script: [[stages/04-script/output/2026-11-30-deepseek-harness-uploads-your-script]]
 - Package: (filled by stage 05)
 - Voice: (filled by stage 06)
 - Render: (filled by stage 07)
@@ -35,4 +35,4 @@ blotato_post_id: ""
 - Research checkpoint (angle confirm, unattended): kept the pick's angle (default-on session-log upload; three settings or a local model as the fix) with slug 2026-11-30-deepseek-harness-uploads-your; no redirect, no swap requested. Sources agree on mechanism and incident, one conflict (README default-on vs privacy-doc opt-in) recorded under brief Notes with the README trusted for default history.
 
 ## Build journal
-
+- 2026-11-30T13:37:17Z scripted (unattended 2026-11-30): worked-example beat news-react-so-what 20-18; validator 0 blockers, eval hard gates pass, variety ok (5 comparisons); fixes: hook_text carries DeepSeek entity, hook scene 7.9 to 7.2 s, graft of A's docs-conflict line into s05, writer B rerun after empty 32k output, mood/hashtags/hook_candidates/style_pack patched
