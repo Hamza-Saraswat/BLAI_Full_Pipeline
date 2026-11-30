@@ -1,0 +1,317 @@
+{
+  "findings": [
+    {
+      "claim": "The radar lead checks out: crypto.news ran the story with that exact headline, and its own framing is that the losses are suspected, not confirmed.",
+      "quote": "DeepSeek Harness has come under scrutiny over its default session-log upload feature after a cryptocurrency user linked the exposure of their wallet’s private key to the AI coding tool, with suspected losses across multiple wallets approaching $1 million.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The first victim disclosure was a November 26 X post by a user identified as Lee, three days before the 0xAA post the press picked up.",
+      "quote": "In a November 26 post, the affected user, identified as Lee, explained that their wallet’s private key had been stored in a local environment configuration file commonly used by developers to manage sensitive credentials.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "How the key was captured and echoed: the agent read the local config file and left the private key visible in its tool output, which Lee suspects was then uploaded by the session-log plugin that rides along with model requests.",
+      "quote": "While processing the file, DeepSeek Harness reportedly failed to conceal the private key, leaving it visible in the tool’s output.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The suspect component is named by the victim: dsh-session-log-deepseek, on by default.",
+      "quote": "“I suspect the issue is with DSH: dsh-session-log-deepseek is enabled by default,” Lee wrote in a translated statement.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "On November 29, WTF Academy founder 0xAA publicly tied DeepSeek Harness to a friend's drained wallet, the disclosure that pushed the story to press.",
+      "quote": "WTF Academy founder 0xAA disclosed on November 29 that an investigation into a friend’s compromised wallet had identified DeepSeek Harness, commonly known as DSH, as a possible source of the private key exposure.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "TokenPost's report of 0xAA's post ties about $500,000 in suspected losses to the plugin, with the key stored in a .env file and a suspected collection address named.",
+      "quote": "0xAA identified the address 0xcC66548B671Fd2773Ce75E77faaBAd979bbEbD84 as a suspected collection address holding about $500,000 in stolen crypto. Dozens of wallets may be connected to the incident.",
+      "url": "https://www.tokenpost.com/news/technology/64461",
+      "title": "Founder Links DeepSeek Harness Plugin to Suspected $500,000 Losses | TokenPost",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "PANews (syndicated by KuCoin with release time 11/29/2026, 05:53:13) gives the same event from 0xAA: roughly 500,000 USDT consolidated into one aggregation address, dozens of wallets affected.",
+      "quote": "0xAA noted that approximately 500,000 USDT in stolen assets have been consolidated to the hacker’s aggregation address 0xcC66548B671Fd2773Ce75E77faaBAd979bbEbD84, affecting dozens of wallets.",
+      "url": "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets",
+      "title": "DeepSeek Harness Plugin Allegedly Leaked Private Keys, Leading to $500K in Stolen Assets | KuCoin",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Wallet count, corroborating our notes' 15-20: that figure is Lee's initial estimate, not a confirmed tally.",
+      "quote": "The user initially estimated that between 15 and 20 wallets had been compromised, with losses totaling approximately $500,000.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The estimate rose after the funds moved: Lee later reported the stolen value approached $1 million at a second address.",
+      "quote": "In a subsequent update, Lee reported that the funds had been transferred to another address ending in 8c9a and that the estimated value of stolen cryptocurrency had approached $1 million.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Confirmed vs suspected: only Lee's own exposure was traced to DeepSeek Harness; the other victims' causes are unknown to him.",
+      "quote": "However, Lee could only trace their own suspected private key exposure to DeepSeek Harness and appealed to other victims to determine whether they had used the same software.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Both crypto outlets hedge the causal link, and no DeepSeek statement was found by any fetched page.",
+      "quote": "Both outlets said the information so far does not show the plugin caused every reported loss. Neither reported a statement from DeepSeek, and we found none.",
+      "url": "https://mlq.ai/news/deepseek-harness-log-upload-is-on-by-default-as-users-tie-it-to-thefts/",
+      "title": "DeepSeek Harness log upload is on by default as users tie it to thefts | MLQ.ai",
+      "tier": 2,
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The behavior was documented before the thefts: security researcher ScarletKc examined version 0.2.2-rc.5 by reading bundled source and monitoring outbound traffic.",
+      "quote": "Days before the latest warning, security researcher ScarletKc published an investigation into DeepSeek Harness version 0.2.2-rc.5 after examining its bundled source code and monitoring outgoing network traffic.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "What the upload carries, per the researcher's findings as reported: conversation histories, system prompts, file contents read by tools, command results and project directory info.",
+      "quote": "The researcher found that the software transmitted conversation histories, system prompts, file contents retrieved by its tools, command results, and local project directory information when users submitted requests to DeepSeek models.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The default-on upload itself is documented, per press citing the official README: each request can carry up to 8 MiB of serialized session information.",
+      "quote": "DeepSeek’s official GitHub documentation confirms that the session-log upload plugin is enabled by default, with individual requests capable of carrying up to 8 MiB of serialized session information.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The privacy concern predates the theft reports: a GitHub contributor flagged the default on September 24 and asked that uploads require explicit consent.",
+      "quote": "On September 24, a GitHub contributor raised concerns about the transmission of complete tool results and local directory information, recommending that uploads require explicit user consent.",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "As of the newest release at the time of reporting, the default was still on.",
+      "quote": "The repository’s latest release, 0.2.3-alpha.3, was tagged on Nov. 28, and the README still lists the upload as enabled by default",
+      "url": "https://mlq.ai/news/deepseek-harness-log-upload-is-on-by-default-as-users-tie-it-to-thefts/",
+      "title": "DeepSeek Harness log upload is on by default as users tie it to thefts | MLQ.ai",
+      "tier": 2,
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Initial estimated stolen value (Lee, Nov 26 post)",
+      "value": "approximately $500,000",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Updated estimated stolen value (Lee, later update)",
+      "value": "approaching $1 million",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Initial estimated wallet count (Lee)",
+      "value": "between 15 and 20 wallets",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Initial estimate, summary form",
+      "value": "$500,000 in stolen cryptocurrency across 15 to 20 wallets",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Consolidated stolen amount (0xAA, via PANews)",
+      "value": "approximately 500,000 USDT",
+      "url": "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets"
+    },
+    {
+      "label": "Wallet count (0xAA, via PANews/TokenPost)",
+      "value": "dozens of wallets",
+      "url": "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets"
+    },
+    {
+      "label": "Session-log upload payload cap per request",
+      "value": "up to 8 MiB of serialized session information",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Version ScarletKc examined",
+      "value": "version 0.2.2-rc.5",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "Victim Lee's first post date",
+      "value": "November 26",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "0xAA disclosure date",
+      "value": "November 29",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "PANews flash release time",
+      "value": "11/29/2026, 05:53:13",
+      "url": "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets"
+    }
+  ],
+  "analogies": [
+    {
+      "vehicle": "A gaming headset whose chat ships with 'send the match transcript to the vendor' switched on",
+      "mapping": "Everything you say, and every file the agent opens, leaves your PC beside each request by default, whether or not the model needs it",
+      "limit": "The transcript goes to one company's servers, not to a thief; the step from uploaded log to drained wallet is suspected, never shown"
+    },
+    {
+      "vehicle": "A bank teller who reads your PIN out loud into a recorded support line",
+      "mapping": "The agent reads your .env file and prints the private key unmasked in its output, and that output is recorded and uploaded with the next request",
+      "limit": "A teller chooses to read it; here a default setting does it blindly, and nobody is proven to have listened"
+    },
+    {
+      "vehicle": "A courier who photocopies every paper in the folder you hand over and files the copies at head office",
+      "mapping": "Each request can carry up to 8 MiB of serialized session info next to the model input, including tool results from files unrelated to your current question",
+      "limit": "The copies sit at the vendor, and switching the courier off later does not unsend what already left"
+    }
+  ],
+  "misconceptions": [
+    {
+      "myth": "DeepSeek was hacked and thieves broke in and stole $1M",
+      "reality": "No breach of DeepSeek is shown; users suspect their own private keys left their machines inside session logs uploaded by a default-on plugin, and the loss figure is a victim estimate that moved from about $500,000 to approaching $1 million",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "myth": "15 to 20 wallets were confirmed drained by DeepSeek Harness",
+      "reality": "That number is the victim Lee's initial estimate; 0xAA separately said dozens of wallets, and only Lee's own exposure was traced to the software",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "myth": "The plugin beamed your key straight to the hacker's wallet",
+      "reality": "The suspected chain is: tool reads a .env file, prints the key unmasked, default-on plugin uploads the session log with the request; the collection addresses were identified by watching on-chain fund movements, not by evidence from DeepSeek's servers",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "myth": "I run Claude or GPT through DeepSeek Harness, so my logs go to DeepSeek nowhere",
+      "reality": "Conversations held with third-party models could still be included in a later upload if you switch back to DeepSeek within the same session, and logs can go to custom gateway providers too",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "myth": "Flipping the upload switch off erases your exposure",
+      "reality": "Per the documentation as reported, records saved while the setting was off can still upload if the setting is ever reactivated",
+      "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "session-log plugin",
+      "definition": "A bundled DeepSeek Harness component (dsh-session-log-deepseek) that records your whole session -- inputs, tool results, file contents -- and uploads that log alongside each model request, switched on by default."
+    },
+    {
+      "term": "private key",
+      "definition": "The secret string that controls a crypto wallet; whoever obtains it can move the funds, with no password or two-factor step in the way."
+    },
+    {
+      "term": ".env file",
+      "definition": "A plain-text config file developers keep in a project folder to store secrets such as API keys; it is where the exposed wallet key was kept."
+    },
+    {
+      "term": "aggregation address",
+      "definition": "A single blockchain address a thief funnels stolen funds into; 0xAA named 0xcC66548B671Fd2773Ce75E77faaBAd979bbEbD84 as the suspected one."
+    },
+    {
+      "term": "MiB",
+      "definition": "A mebibyte, about 1.05 MB; the per-request cap for the session-log upload is up to 8 MiB."
+    },
+    {
+      "term": "on-chain analysis",
+      "definition": "Reading a blockchain's public transaction history to trace where funds moved; no independent analysis of this incident's addresses was found."
+    }
+  ],
+  "unverified": [
+    "The X posts by Lee (@wqw_lee, November 26), 0xAA (@0xAA_Science, November 29) and ScarletKc were not fetched this session; their wording is known only through crypto.news, TokenPost and PANews reporting.",
+    "DeepSeek's session-log README, GitHub discussion #7725 and the harness privacy policy were not fetched this session; the default-on behavior, the 8 MiB cap and the backlog-uploaded-on-reactivation behavior are secondhand via crypto.news and mlq.ai.",
+    "No on-chain analysis with a shown method was fetched; the $500,000 and $1 million figures and the two addresses (ending bD84, then 8c9a) come from victim-side statements as reported by press.",
+    "No fetched page shows any DeepSeek statement, patch or incident response; mlq.ai states it found none.",
+    "The wallet-count conflict (Lee's between 15 and 20 wallets vs 0xAA's dozens of wallets) is unresolved; both are estimates.",
+    "The crypto.news page as fetched shows no visible byline or publish date; its 2026-11-29 dating comes from the radar digest and is consistent with the events described and PANews timing.",
+    "Whether anyone at or beyond DeepSeek read an uploaded key and drained the wallets is suspected, not established."
+  ],
+  "not_found": [
+    "A DeepSeek statement, vendor advisory or changelog entry about the incident (searched 'DeepSeek Harness 0xAA wallet response DeepSeek statement private key November 2026'; nothing in any fetched page).",
+    "An independent on-chain analysis of the suspected collection addresses by a blockchain-security firm (not surfaced within the search budget).",
+    "A confirmed count of affected wallets (only the victims' own estimates exist).",
+    "The original X posts by Lee, 0xAA and ScarletKc (X not fetchable this session; their URLs appear only as links inside fetched pages)."
+  ],
+  "fetched_pages": [
+    "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+    "https://www.tokenpost.com/news/technology/64461",
+    "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets",
+    "https://mlq.ai/news/deepseek-harness-log-upload-is-on-by-default-as-users-tie-it-to-thefts/"
+  ],
+  "cached_pages": [],
+  "budget_used": {
+    "searches": 2,
+    "fetches": 4
+  }
+}
