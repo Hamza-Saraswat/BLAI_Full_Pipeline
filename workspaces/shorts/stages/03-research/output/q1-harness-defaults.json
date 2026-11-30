@@ -1,0 +1,308 @@
+{
+  "findings": [
+    {
+      "claim": "DeepSeek Harness (dsh) is an open-source agent harness developed by DeepSeek AI, built on an everything-is-a-plugin architecture powered by the Cordis plugin framework.",
+      "quote": "DeepSeek Harness (`dsh`) is an open-source agent harness developed by DeepSeek AI. It is built on an **everything-is-a-plugin** architecture and powered by Cordis, whose design is described in A Programming Paradigm for Spatiotemporal Composability.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "title": "GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin.",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The project is an explicit developer preview that warns of compatibility-breaking changes and directs users to a safety notice before running it.",
+      "quote": "DeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "title": "GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin.",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The plugin our notes call dsh-session-log is officially the package @deepseek-ai/dsh-session-log-deepseek (config id session-log-deepseek), whose documented purpose is incremental upload of the canonical session log on official DeepSeek API requests.",
+      "quote": "Incremental canonical session-log upload for official DeepSeek LLM API requests. This function plugin injects `ctx.sessions` and `ctx.deepseekLlmApiExtensions`, then owns the `dsh_session_log` request field",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "On every request that carries a live session id, the plugin snapshots the session's events and sends the longest unaccepted run serialized into the dsh_session_log request field.",
+      "quote": "For a request carrying a live `sessionId`, the plugin folds the greatest accepted watermark for that exact Session format generation, snapshots `Session.events`, and sends the longest contiguous run after the watermark that fits `maxBytes`.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The session log is a complete local record of the session -- conversations, tool calls and working-directory paths -- stored under ~/.dsh/sessions/ as zstd-compressed JSONL.",
+      "quote": "All session logs live locally in `~/.dsh/sessions/` (zstd-compressed by default; the current generation is `session.v3.jsonl.zstd` while older sessions keep `session.jsonl.zstd`, in the two-level `--<cwd>--/<id>/` directories), including conversations, tool calls, and working-directory paths",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The privacy page describes what leaves the machine as a raw copy of the session log: full user and assistant messages, tool arguments and results, system prompts, and the local session.cwd path.",
+      "quote": "**Content**: a raw copy of the session log: full user/assistant messages, tool arguments and results, system prompts, and the local `session.cwd` path",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The package README documents the plugin's enabled setting as defaulting to true, with shipped profiles mounting it so the default configuration registers the request field.",
+      "quote": "Shipped profiles mount the plugin, so the default configuration registers the request field and appends the acceptance watermark; `enabled: false` stops the contribution.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The privacy docs page contradicts the README: it states the additional Session-log upload is off by default and lists session-log-deepseek.enabled as default false, with opting in required to send canonical Session-log suffixes.",
+      "quote": "Official DeepSeek requests include plugin package names/versions by default; additional Session-log upload is off.",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "A GitHub user reported on 2026-11-14 that the plugin ships enabled by default in dsh-base on DSH 0.2.2-rc.3, attaching logs that can include full user messages, complete file contents and tool results.",
+      "quote": "I noticed that @deepseek-ai/dsh-session-log-deepseek is enabled by default in @deepseek-ai/dsh-base.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13328",
+      "title": "Concern: Session logs are uploaded to DeepSeek by default - Discussion #13328",
+      "tier": "community",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The dsh_session_log field rides on official DeepSeek API requests (egress destination api.deepseek.com), separate from the OTel telemetry channel, and disabling OTel does not remove it.",
+      "quote": "These are API metadata, separate from OTel, and add no model-input tokens. Disabling OTel does not remove them.",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The separate OTel telemetry endpoint defaults to https://harness-telemetry.deepseeksvc.com/v1/logs and is the channel that DSH_TELEMETRY_DISABLED=1 turns off.",
+      "quote": "the deployer-level default is `https://harness-telemetry.deepseeksvc.com/v1/logs`",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Disabling the upload is documented in two places: a Web UI switch under Settings, General, Data management called 'Upload session log when using the official model API', and config overlays that set enabled to false.",
+      "quote": "The Web **Settings → General → Data management → Upload session log when using the official model API** switch persists `enabled` through the Host configuration.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Config overlays are loaded with dsh web --patch and the effective composition can be inspected with --dump-config.",
+      "quote": "Load with `dsh web --patch ./privacy.yml` and inspect the effective composition with `--dump-config`.",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Re-enabling the plugin after disabling it resumes the unaccepted suffix, including events recorded while it was disabled.",
+      "quote": "Re-enabling resumes the unaccepted suffix, including events recorded while disabled.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The model never sees the uploaded log: dsh_session_log is request metadata outside the messages, system prompt and tool schemas, costing zero model-input tokens.",
+      "quote": "Nothing. `dsh_session_log` is a sibling of the DeepSeek request's model-input fields and is not inserted into `messages`, the system prompt, or tool schemas.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "No user-facing redaction is documented for the dsh_session_log upload; the only exclusion mechanism is a programmatic predicate API for plugins.",
+      "quote": "Plugins can register synchronous, side-effect-free predicates with `ctx.sessionLogDeepSeek.registerExclusion()`.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "One request's log field is capped by default at 8 MiB, and a backlog above the cap drains across consecutive accepted requests.",
+      "quote": "`maxBytes` -- 8 MiB -- Largest serialized `dsh_session_log` field, in UTF-8 bytes, that one request carries.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "tier": "primary",
+      "confidence": "high",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Official DeepSeek requests also carry a persistent random UUID in the x-deepseek-harness-user-id header, letting the receiver correlate uploads without building its own identity.",
+      "quote": "`dsh-llm-deepseek` sends it in the `x-deepseek-harness-user-id` header",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "title": "Data and Privacy - DeepSeek Harness",
+      "tier": "docs",
+      "confidence": "medium",
+      "via": "web_extract",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "dsh_session_log per-request size cap (default maxBytes)",
+      "value": "8 MiB",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md"
+    },
+    {
+      "label": "model-input token cost of the log upload",
+      "value": "Zero model-input tokens",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md"
+    },
+    {
+      "label": "outer DSH shutdown deadline default for the telemetry exporter",
+      "value": "3000ms",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy"
+    },
+    {
+      "label": "GitHub stars at access date",
+      "value": "289.1k stars",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "label": "GitHub forks at access date",
+      "value": "36.2k forks",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    }
+  ],
+  "analogies": [
+    {
+      "vehicle": "Dashcam with automatic cloud backup",
+      "mapping": "The agent keeps a running tape of everything said, opened and run in the cab, and the plugin quietly uploads that tape to the manufacturer every time you stop for fuel (every API call).",
+      "limit": "A dashcam is built to record and you know where the tape goes; the session log is a working diary the harness needs anyway, and the upload is a side channel inside a request you already expected."
+    },
+    {
+      "vehicle": "Loyalty card that itemizes your whole basket",
+      "mapping": "Every official-model request carries not just your question but the itemized list of everything the agent did since the last accepted visit.",
+      "limit": "A loyalty card only totals what you bought at that one store; the log spans your whole workspace, and the next request still receives the accumulated backlog."
+    },
+    {
+      "vehicle": "Game launcher crash reporter, but for your whole session",
+      "mapping": "Like telemetry you never opted into, except it ships raw session content instead of aggregate crash stats.",
+      "limit": "Launcher telemetry is usually aggregate and anonymized; this upload is content-level, unredacted unless someone mounted redaction rules, and tied to a persistent anonymous id."
+    }
+  ],
+  "misconceptions": [
+    {
+      "myth": "DeepSeek Harness is a model you download, like a GGUF file.",
+      "reality": "It is an open-source agent harness -- the tool layer wrapped around a model -- developed by DeepSeek AI; the egress list names api.deepseek.com for LLM calls, bypassable by switching provider.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "myth": "Turning off telemetry stops your session log from leaving.",
+      "reality": "DSH_TELEMETRY_DISABLED only stops the OTel telemetry export; the dsh_session_log API field is a separate control and disabling OTel does not remove it.",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy"
+    },
+    {
+      "myth": "The uploaded log is part of what the model reads, so it makes answers better.",
+      "reality": "dsh_session_log is request metadata outside the prompt; the model sees nothing and it costs zero model-input tokens.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md"
+    },
+    {
+      "myth": "It only sends anonymized usage statistics.",
+      "reality": "What leaves is a raw copy of the session log: full user/assistant messages, tool arguments and results, system prompts, and the local session.cwd path.",
+      "url": "https://deepseekdocs.com/en/docs/user-guide/privacy"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent harness",
+      "definition": "The program wrapped around an AI model that gives it tools, files and a session to work in; DeepSeek Harness (dsh) is DeepSeek's open-source one."
+    },
+    {
+      "term": "session log",
+      "definition": "The append-only local file under ~/.dsh/sessions/ that records everything that happens in a session: messages, file reads and writes, commands and their results."
+    },
+    {
+      "term": "plugin",
+      "definition": "A swappable unit in dsh; the model adapter, tools, session log and even the agent loop are plugins, so each can be replaced or switched off in configuration."
+    },
+    {
+      "term": "dsh_session_log",
+      "definition": "The request field the session-log plugin uses to attach the not-yet-accepted part of your session log to every official DeepSeek API request."
+    },
+    {
+      "term": "watermark",
+      "definition": "The durable marker of what the server already accepted, so each upload sends only the new suffix; re-enabling the plugin resumes from it."
+    },
+    {
+      "term": "OTel telemetry",
+      "definition": "The separate OpenTelemetry export channel that ships logs to a collector endpoint; it defaults to sending only when you submit feedback."
+    },
+    {
+      "term": "request metadata",
+      "definition": "Data attached to an API request outside the prompt; the model never reads it, but the server receives it."
+    },
+    {
+      "term": "zstd",
+      "definition": "The compression used on stored session logs, which is why the local files are not plain text you can open in an editor."
+    }
+  ],
+  "unverified": [
+    "The ownership of deepseekdocs.com could not be verified this session; the repository README points to deepseek-harness.github.io as official documentation, so the privacy page was treated as tier 2 with medium confidence.",
+    "A GitHub user reported on 2026-11-14 that the plugin was enabled by default in dsh-base on DSH 0.2.2-rc.3 and that uploads can include complete file contents; this is a tier-4 lead corroborated by the README's default true but contradicted by the privacy page's default false.",
+    "No fetched page states which release or date first shipped session-log-deepseek or first made it default-on; a third-party changelog site appeared in search results but was not fetched within budget.",
+    "Whether DeepSeek deletes already-uploaded session logs on request is unanswered in the fetched pages; the question was asked in discussion #13328, which had zero replies.",
+    "The privacy page's description of uploaded content sits in its telemetry/feedback section; no fetched page states that content verbatim for the dsh_session_log API path, though both channels ship the same canonical session log.",
+    "The suspected $1M private-key exposure disclosed 2026-11-29 is outside this question's scope and was not researched here."
+  ],
+  "not_found": [
+    "The release or date that introduced the session-log-deepseek plugin (searched 'dsh-session-log-deepseek release notes introduced version 0.2.0 changelog'); the official releases page exists with 45 tags but was not fetched within the 4-fetch budget.",
+    "An official maintainer response to the default-on concern in discussion #13328 (zero replies as of 2026-11-30).",
+    "A primary page giving a first-seen version or date for the default-on upload behavior."
+  ],
+  "fetched_pages": [
+    "https://deepseekdocs.com/en/docs/user-guide/privacy",
+    "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+    "https://github.com/deepseek-ai/deepseek-harness/discussions/13328",
+    "https://github.com/deepseek-ai/deepseek-harness"
+  ],
+  "cached_pages": [],
+  "budget_used": {
+    "searches": 3,
+    "fetches": 4
+  }
+}
