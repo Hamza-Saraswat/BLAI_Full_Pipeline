@@ -1,0 +1,217 @@
+{
+  "slug": "2026-11-30-deepseek-harness-uploads-your",
+  "topic": "DeepSeek Harness uploads your session logs by default",
+  "generated_at": "2026-11-30T12:49:25Z",
+  "depth": "standard",
+  "thesis": "The suspected million-dollar key exposure tied to DeepSeek Harness's session-log upload is a default you can turn off tonight, and the quiet part is that what leaves is a raw, unredacted copy of everything your agent read and did.",
+  "explanation_path": "Open on what the viewer already has: an agent reading files and running commands in their project folder. Name the session log the harness keeps anyway, every message, every file read, every command result, and the plugin that folds the not-yet-accepted part of that log into each official DeepSeek request as metadata the model never sees. Land the incident that made it news: a developer's .env file, a private key echoed in tool output, wallets drained, all suspected and none confirmed as a breach of DeepSeek. Then the mechanical truth the docs spell out: telemetry off is not this off; the upload is a separate request field; disabling the plugin stops new uploads, a re-enable resumes the backlog, and what already left needs a deletion request. Close on the exit: the same models run at home, from a 1.1GB distill to a 404GB full model, and a local model has no one to upload to.",
+  "claims": [
+    {
+      "claim": "DeepSeek Harness (dsh) is an open-source agent harness from DeepSeek AI built on an everything-is-a-plugin architecture; the session-log function is one swappable plugin.",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "source_title": "GitHub - deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin.",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The session-log plugin owns the dsh_session_log request field and sends the longest unaccepted run of the session log with every official DeepSeek API request, with the largest serialized field one request carries defaulting to 8 MiB.",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "source_title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The upload's content is a raw copy of the session log: full user/assistant messages, tool arguments and results, system prompts, and the local session.cwd path.",
+      "source_url": "https://deepseekdocs.com/en/docs/user-guide/privacy",
+      "source_title": "Data and Privacy - DeepSeek Harness",
+      "source_quality": "docs",
+      "confidence": "medium",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "The plugin's enabled setting defaults to true with shipped profiles mounting it, and a GitHub discussion dated 2026-11-14 reports it enabled by default in dsh-base on DSH 0.2.2-rc.3; the current privacy doc instead lists session-log-deepseek.enabled as false with opt-in (conflict recorded under Notes).",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "source_title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "A cryptocurrency user identified as Lee disclosed on November 26 that their wallet's private key, stored in a local .env file, was left visible in DeepSeek Harness's tool output and suspects the session-log plugin uploaded it; the estimated loss moved from approximately $500,000 across between 15 and 20 wallets to approaching $1 million.",
+      "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+      "source_title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+      "source_quality": "docs",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "On November 29, WTF Academy founder 0xAA tied a friend's compromised wallet to DeepSeek Harness, naming a suspected collection address holding about $500,000 and dozens of wallets; only Lee's own exposure was traced to the software and no fetched page carries a DeepSeek statement.",
+      "source_url": "https://www.tokenpost.com/news/technology/64461",
+      "source_title": "Founder Links DeepSeek Harness Plugin to Suspected $500,000 Losses",
+      "source_quality": "docs",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "Disabling the upload is documented: the Web Settings switch \"Upload session log when using the official model API\", or a config overlay setting enabled: false loaded with dsh web --patch and checked with --dump-config; re-enabling resumes the unaccepted suffix, including events recorded while the plugin was disabled.",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md",
+      "source_title": "deepseek-harness/packages/session/session-log-deepseek/README.md at master",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    },
+    {
+      "claim": "DeepSeek models run locally tonight: ollama run deepseek-r1 pulls the 8B distill at 5.2GB with a 128K context window, tags run from 1.1GB (1.5b) to 404GB (671b), and the Unsloth 671B GGUF ladder bottoms out at 131GB for the 1.58-bit quant.",
+      "source_url": "https://ollama.com/library/deepseek-r1",
+      "source_title": "deepseek-r1 - Ollama",
+      "source_quality": "primary",
+      "confidence": "high",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "key_numbers": [
+    {
+      "label": "largest serialized dsh_session_log field one request carries (default maxBytes)",
+      "value": "8 MiB",
+      "source_url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/session/session-log-deepseek/README.md"
+    },
+    {
+      "label": "updated estimated stolen value (Lee)",
+      "value": "approaching $1 million",
+      "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "initial estimated stolen value (Lee)",
+      "value": "approximately $500,000",
+      "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "initial estimated wallet count (Lee)",
+      "value": "between 15 and 20 wallets",
+      "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/"
+    },
+    {
+      "label": "consolidated stolen amount at suspected collection address (0xAA, via PANews)",
+      "value": "approximately 500,000 USDT",
+      "source_url": "https://www.kucoin.com/news/flash/deepseek-harness-plugin-allegedly-leaked-private-keys-resulting-in-500k-in-stolen-assets"
+    },
+    {
+      "label": "Ollama deepseek-r1 default tag (8B distill)",
+      "value": "5.2GB (128K context window)",
+      "source_url": "https://ollama.com/library/deepseek-r1"
+    },
+    {
+      "label": "smallest DeepSeek-R1 local tag (1.5b)",
+      "value": "1.1GB (128K context window)",
+      "source_url": "https://ollama.com/library/deepseek-r1"
+    },
+    {
+      "label": "full 671B model, 1.58-bit quant floor",
+      "value": "131GB",
+      "source_url": "https://huggingface.co/unsloth/DeepSeek-R1-GGUF"
+    }
+  ],
+  "analogy_candidates": [
+    {
+      "vehicle": "a bank teller who reads your PIN out loud into a recorded support line",
+      "mapping": "the agent reads your .env file and prints the private key unmasked in its output, and that output is recorded and uploaded with the next request",
+      "limit": "a teller chooses to read it; a default setting does it blindly, and nobody is proven to have listened"
+    },
+    {
+      "vehicle": "a dashcam whose footage backs up to the manufacturer's cloud by default",
+      "mapping": "the harness keeps a running tape of everything said, opened and run, and the plugin ships that tape beside each official API request, up to 8 MiB at a time",
+      "limit": "a dashcam records knowingly and the tape goes to one company's servers, not to a thief; the step from uploaded log to drained wallet is suspected, never shown"
+    },
+    {
+      "vehicle": "a courier who photocopies every paper in the folder you hand over and files the copies at head office",
+      "mapping": "each request can carry a serialized copy of your session next to the model input, including tool results from files unrelated to your current question",
+      "limit": "the copies sit at the vendor, and switching the courier off later does not unsend what already left"
+    }
+  ],
+  "misconceptions": [
+    {
+      "myth": "DeepSeek was hacked and thieves broke in and stole $1M",
+      "reality": "no breach of DeepSeek is shown; users suspect their own keys left their machines inside session logs, and the loss figure is a victim estimate that moved from about $500,000 to approaching $1 million (claim 5)"
+    },
+    {
+      "myth": "turning off telemetry stops the upload",
+      "reality": "DSH_TELEMETRY_DISABLED only stops the OTel telemetry export; the dsh_session_log request field is a separate control and disabling OTel does not remove it (claim 2)"
+    },
+    {
+      "myth": "the model reads the uploaded log, so it makes answers better",
+      "reality": "the field is request metadata outside the messages, system prompt and tool schemas, and costs zero model-input tokens (claim 2)"
+    },
+    {
+      "myth": "you need a datacenter to run DeepSeek locally",
+      "reality": "the distills start at 1.1GB with a 128K context window and the 8B default is 5.2GB, sized for a gaming PC (claim 8)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent harness",
+      "definition": "the program wrapped around an AI model that gives it tools, files and a session to work in; DeepSeek Harness (dsh) is DeepSeek's open-source one"
+    },
+    {
+      "term": "session log",
+      "definition": "the append-only local file under ~/.dsh/sessions/ recording everything that happens in a session: messages, file reads and writes, commands and their results"
+    },
+    {
+      "term": "session-log plugin",
+      "definition": "the bundled component (@deepseek-ai/dsh-session-log-deepseek) that uploads the not-yet-accepted part of the session log with each official DeepSeek API request"
+    },
+    {
+      "term": ".env file",
+      "definition": "a plain-text config file developers keep in a project folder to store secrets such as API keys; it is where the exposed wallet key was kept"
+    },
+    {
+      "term": "private key",
+      "definition": "the secret string that controls a crypto wallet; whoever obtains it can move the funds, with no password or two-factor step in the way"
+    },
+    {
+      "term": "OTel telemetry",
+      "definition": "the separate OpenTelemetry export channel that ships logs to a collector endpoint; turning it off does not touch the session-log upload"
+    },
+    {
+      "term": "GGUF",
+      "definition": "a single-file format for storing quantized model weights that runtimes like Ollama, LM Studio and llama.cpp load directly"
+    },
+    {
+      "term": "distill model",
+      "definition": "a smaller model fine-tuned on a big model's reasoning traces so it fits on consumer hardware"
+    },
+    {
+      "term": "VRAM",
+      "definition": "the dedicated memory on a graphics card; model weights, KV cache and runtime overhead all must fit there"
+    },
+    {
+      "term": "MiB",
+      "definition": "a mebibyte, about 1.05 MB; the per-request cap for the session-log upload is 8 MiB"
+    }
+  ],
+  "unverified": [
+    "The X posts by Lee, 0xAA and ScarletKc were not fetched this session; their wording is known only through press reports.",
+    "No DeepSeek statement, patch or incident response was found in any fetched page.",
+    "No independent on-chain analysis of the suspected collection addresses was fetched; the $500,000 and $1 million figures and the two addresses come from victim-side statements as reported by press.",
+    "Whether anyone at or beyond DeepSeek read an uploaded key and drained the wallets is suspected, not established.",
+    "Ownership of deepseekdocs.com could not be verified this session; the repository README points to deepseek-harness.github.io, so the privacy page was treated as second-tier.",
+    "Which release first shipped the session-log plugin, or first made it default-on, is unresolved.",
+    "Whether DeepSeek deletes already-uploaded session logs on request is unanswered; no documented deletion channel was found.",
+    "The 131GB (table) versus 140 GB (sidebar) figure for the 1.58-bit 671B quant appears on the same Unsloth card; the table value is quoted.",
+    "A Reddit report that a 128GB-RAM/16GB-VRAM machine runs the 1.58-bit full R1 at a few tokens per second; no first-party measurement exists.",
+    "LM Studio's VRAM-fit guidance per DeepSeek GGUF quant was not fetched; that runtime path is named but unmeasured."
+  ],
+  "suggested_outline": "A developer's .env file gets read by their AI agent, the private key is echoed unmasked in the tool's output, and wallets holding a suspected $1 million drain days later; nothing confirmed, all suspected, and the suspected carrier is the session log that left their machine by default.\nWhat the session log actually is and what rides on every official request: a raw, unredacted copy, messages, file contents, command results, local paths, up to 8 MiB a request, as metadata the model never sees and telemetry-off does not stop.\nThe exit in three moves tonight: flip the plugin off in settings or a two-line config patch, clear or redact ~/.dsh/sessions/ and ask DeepSeek to delete what already left, or skip the seam entirely and run DeepSeek at home from a 1.1GB distill up.",
+  "notes": "The plugin README (primary) documents enabled: true as the default with shipped profiles mounting it; the current privacy doc (second-tier, ownership unverified) lists session-log-deepseek.enabled as false with opt-in. We trust the README plus the 2026-11-14 discussion report and press corroboration for the default-on history, and the privacy page for what leaves and how to disable it; the honest script line is that the default has shipped on, the docs now describe an opt-in, and either way the viewer should check tonight. The wallet-count conflict (Lee's between 15 and 20 wallets versus 0xAA's dozens of wallets) is unresolved; both are estimates and the narration should keep the word suspected. The 131GB versus 140 GB figure for the 1.58-bit 671B quant appears on the same Unsloth card (table versus sidebar); the table value is quoted.",
+  "viewer_situation": "You run an AI coding agent at home, point it at your project folder, and keep keys and tokens in a .env file it can read.",
+  "has_process": true,
+  "process_steps": [
+    "Flip the session-log plugin off: the Web Settings switch \"Upload session log when using the official model API\", or a config overlay with enabled: false under session-log-deepseek, loaded with dsh web --patch and confirmed with --dump-config.",
+    "Turn off the other two channels while you are in there: export DSH_TELEMETRY_DISABLED=1 for the OTel export, and enabled: false under plugin-package-inventory-deepseek for the plugin inventory header.",
+    "Scrub the local copies: the zstd-compressed logs under ~/.dsh/sessions/ (deleting the directory clears them; redact before any backup or share), and reset ~/.dsh/.anonymous-user-id if you want a new random UUID.",
+    "Chase what already left: the documented options are a deletion request to DeepSeek for previously uploaded data, remembering that re-enabling the plugin later resumes uploading events recorded while it was off.",
+    "Or leave the seam entirely: ollama run deepseek-r1 pulls the 8B distill (5.2GB, 128K context window) and a local model has no session log to upload."
+  ],
+  "objection": "The thefts are unproven, the current docs list the upload as opt-in, and no fetched page shows DeepSeek holding anyone's key."
+}
