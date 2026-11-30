@@ -2,14 +2,14 @@
 slug: 2026-11-29-calyban-an-app-store-for-your
 workspace: shorts
 title: "Calyban: install Claude Code skills with a malware check"
-status: review
+status: expired
 pillar: news-react
 structure: story-first
 format: classic
 style_pack: signal
 value_types: "EQUIPS,TEACHES"
 created: 2026-11-29
-updated: "2026-11-29T13:32:56Z"
+updated: "2026-11-30T14:35:47Z"
 publish_slot: ""
 seo_score: 88
 feedback: ""
@@ -45,3 +45,4 @@ blotato_post_id: ""
 - 2026-11-29T13:32:59Z 07-render ok 37.00s: 7 scenes via scene_worker.py, lint True, safe-zone True, loop True, card message_id 413
 - 2026-11-29T13:32:59Z 07-render ok 704s
 - 2026-11-29T13:33:01Z build done, status review
+- 2026-11-30T14:35:47Z 2026-11-30T14:35:47Z expired: not from today's picks (2026-11-30); the factory carries no backlog

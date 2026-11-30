@@ -2,14 +2,14 @@
 slug: 2026-11-29-ramgod-runs-moe-models-bigger
 workspace: shorts
 title: Ramgod runs MoE models bigger than your RAM on an 8GB Mac
-status: idea
+status: expired
 pillar: comparison
 structure: ""
 format: smooth-explainer
 style_pack: ""
 value_types: "EQUIPS,TEACHES"
 created: 2026-11-29
-updated: "2026-11-29T12:12:06Z"
+updated: "2026-11-30T14:35:47Z"
 publish_slot: ""
 seo_score: 0
 feedback: ""
@@ -36,4 +36,4 @@ blotato_post_id: ""
 - Why: 52.4 opportunity, comparison lane frees rotation vs yesterday and the 3-5x claim needs its own beat
 
 ## Build journal
-
+- 2026-11-30T14:35:47Z 2026-11-30T14:35:47Z expired: not from today's picks (2026-11-30); the factory carries no backlog
