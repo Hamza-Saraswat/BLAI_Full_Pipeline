@@ -2,14 +2,14 @@
 slug: 2026-11-30-deepseek-harness-uploads-your
 workspace: shorts
 title: DeepSeek Harness uploads your session logs by default
-status: review
+status: expired
 pillar: news-react
 structure: worked-example
 format: classic
 style_pack: terminal
 value_types: "EQUIPS,REFRAMES"
 created: 2026-11-30
-updated: "2026-11-30T13:56:49Z"
+updated: "2026-12-01T14:35:34Z"
 publish_slot: ""
 seo_score: 88
 feedback: ""
@@ -43,3 +43,4 @@ blotato_post_id: ""
 - 2026-11-30T13:56:52Z 07-render ok 36.30s: 6 scenes via scene_worker.py, lint True, safe-zone True, loop True, card message_id 416
 - 2026-11-30T13:56:52Z 07-render ok 185s
 - 2026-11-30T13:56:54Z build done, status review
+- 2026-12-01T14:35:34Z 2026-12-01T14:35:34Z expired: not from today's picks (2026-12-01); the factory carries no backlog

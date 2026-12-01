@@ -2,14 +2,14 @@
 slug: 2026-11-30-run-deepseek-v4-1-flash-1017-o
 workspace: shorts
 title: Run DeepSeek V4.1 Flash 1017 on one 80GB card at 100 tok/s
-status: idea
+status: expired
 pillar: how-to
 structure: ""
 format: smooth-explainer
 style_pack: ""
 value_types: "EQUIPS,PROVES"
 created: 2026-11-30
-updated: "2026-11-30T12:08:37Z"
+updated: "2026-12-01T14:35:34Z"
 publish_slot: ""
 seo_score: 0
 feedback: ""
@@ -34,4 +34,4 @@ blotato_post_id: ""
 ## Decisions
 
 ## Build journal
-
+- 2026-12-01T14:35:34Z 2026-12-01T14:35:34Z expired: not from today's picks (2026-12-01); the factory carries no backlog
